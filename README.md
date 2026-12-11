@@ -55,36 +55,6 @@ ____
 <a href="https://codeforces.com/profile/noushadbug"><img src="https://img.shields.io/badge/codeforces-yellow?&style=for-the-badge&logo=codeforces&logoColor=white"/></a></p> <h6 align="center"> Total Solved: 200 | Total Tried: 40 | Total Attempted: 156</h6>
 
 ---
-<h3 align="center">📊 Statistics 📊</h3>
-
-<h3 align="center">
- <img align="center" src="http://github-readme-streak-stats.herokuapp.com?user=noushadBug&theme=dark&background=FD2D2D00&hide_border=true&currStreakNum=DD0000&sideLabels=DD2727&sideNums=1CDDAD" alt="NoushadBug"/>
-</h3>
-
-| | | 
-| :--: | :--: |
-| | |
-| [![Noushad's github stats](https://github-readme-stats.vercel.app/api?username=NoushadBug&count_private=true&show_icon=true&card_width=400&bg_color=00000000&title_color=FA8C00&text_color=949CA5&show_icons=true&hide_border=true&icon_color=CC5160)](https://github-readme-stats.vercel.app/api?username=NoushadBug&count_private=true&show_icon=true&card_width=400&bg_color=80,bdc3c7,2c3e50&title_color=fff&text_color=fff&icon_color=58A6FF) | <a href=""><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoushadBug&card_width=400&bg_color=00000000&title_color=FA8C00&text_color=949CA5&show_icons=true&hide_border=true&icon_color=CC5160" alt="NoushadBug"/></a>
-| | | 
-| <img  src="https://wakatime.com/share/@NoushadBug/d45f6648-d4d8-429d-a0c3-2c8789f95e81.svg"/> | <a href="https://wakatime.com/share/@NoushadBug/7446b87f-0bb1-4a7a-8732-4fc0aaa03068.svg"><img  src="https://wakatime.com/share/@NoushadBug/7446b87f-0bb1-4a7a-8732-4fc0aaa03068.svg" /></a> |
-| | |
-
-<h3 align="center">
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 24 October 2026 - To: 31 October 2026
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
-</h3>
-<img src="https://activity-graph.herokuapp.com/graph?username=noushadBug&bg_color=00000&hide_border=true" width="100%"/>
-
----
 
 <h3 align="center">📫 Reach me 📫</h3>
 <br />
